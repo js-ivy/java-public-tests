@@ -46,7 +46,11 @@ java-public-tests/
 ├── Zadanie4/
 │   ├── src/
 │   └── test/
-└── Zadanie5/
+├── Zadanie5/
+│   ├── src/
+│   └── test/
+└── Zadanie6/
+    ├── pom.xml
     ├── src/
     └── test/
 ```
@@ -59,6 +63,14 @@ Przed uruchomieniem testów należy umieścić własną klasę rozwiązania w ka
 `ZadanieX/src`. Nazwa klasy oraz jej interfejs bazowy muszą być zgodne z treścią
 zadania. Plik powinien pozostać w pakiecie domyślnym — nie należy dodawać na
 jego początku deklaracji `package`.
+
+Dla zadania 6 zapisz klasę `ParallelProcessor` implementującą
+`ParallelProcessorInterface` w pliku `Zadanie6/src/ParallelProcessor.java`.
+Po dodaniu rozwiązania uruchom z katalogu głównego:
+
+```bash
+mvn -pl Zadanie6 test
+```
 
 ## IntelliJ IDEA
 
@@ -73,8 +85,8 @@ jego początku deklaracji `package`.
 6. Aby sprawdzić jedno zadanie, rozwiń jego moduł, następnie **Lifecycle** i
    uruchom dwukrotnym kliknięciem cel **test**.
 7. Aby sprawdzić wszystkie zadania, uruchom **test** w sekcji **Lifecycle**
-   nadrzędnego projektu `java-public-tests`. Wszystkie pięć rozwiązań musi
-   być wtedy obecne.
+   nadrzędnego projektu `java-public-tests`. Rozwiązania wszystkich zadań
+   muszą być wtedy obecne.
 
 Można również kliknąć prawym przyciskiem myszy klasę testową lub katalog
 `test` i wybrać **Run Tests**. Uruchomienie celu Maven `test` jest jednak
