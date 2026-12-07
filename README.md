@@ -49,7 +49,11 @@ java-public-tests/
 ├── Zadanie5/
 │   ├── src/
 │   └── test/
-└── Zadanie6/
+├── Zadanie6/
+│   ├── pom.xml
+│   ├── src/
+│   └── test/
+└── Zadanie7/
     ├── pom.xml
     ├── src/
     └── test/
@@ -64,12 +68,12 @@ Przed uruchomieniem testów należy umieścić własną klasę rozwiązania w ka
 zadania. Plik powinien pozostać w pakiecie domyślnym — nie należy dodawać na
 jego początku deklaracji `package`.
 
-Dla zadania 6 zapisz klasę `ParallelProcessor` implementującą
-`ParallelProcessorInterface` w pliku `Zadanie6/src/ParallelProcessor.java`.
+Dla zadania 7 zapisz klasę `AssemblyLine` implementującą
+`AssemblyLineInterface` w pliku `Zadanie7/src/AssemblyLine.java`.
 Po dodaniu rozwiązania uruchom z katalogu głównego:
 
 ```bash
-mvn -pl Zadanie6 test
+mvn -pl Zadanie7 test
 ```
 
 ## IntelliJ IDEA
